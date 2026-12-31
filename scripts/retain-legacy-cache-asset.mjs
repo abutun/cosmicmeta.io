@@ -9,3 +9,8 @@ const target = new URL('../dist/assets/' + name, import.meta.url);
 const digest = createHash('sha256').update(readFileSync(source)).digest('hex');
 if (digest !== expected) throw new Error('Unexpected cached legacy stylesheet hash');
 copyFileSync(source, target);
+
+// Vite intentionally has publicDir disabled. Publish only these two fixed SEO files.
+for (const file of ['robots.txt', 'sitemap.xml']) {
+  copyFileSync(new URL('../www/' + file, import.meta.url), new URL('../dist/' + file, import.meta.url));
+}
