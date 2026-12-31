@@ -41,7 +41,7 @@ h1, h2 { font-family: var(--font-display); font-style: normal; font-weight: 600;
 .hero-index div { display: flex; flex-wrap: wrap; gap: var(--space-sm); justify-content: space-between; }
 .hero-index dt { color: var(--color-muted); }
 .hero-index dd { margin: 0; }
-.hero-art-wrap { align-items: center; display: grid; justify-self: center; max-inline-size: 34rem; position: relative; }
+.hero-art-wrap { align-items: center; display: grid; justify-self: center; inline-size: 100%; min-inline-size: 0; max-inline-size: 34rem; overflow: clip; position: relative; }
 .hero-art { filter: saturate(.92) contrast(1.06); inline-size: 100%; mix-blend-mode: screen; position: relative; z-index: 1; }
 .orbit { border: var(--rule-hair) solid color-mix(in oklab, var(--color-accent) 40%, transparent); border-radius: 50%; left: 50%; position: absolute; top: 50%; transform: translate(-50%, -50%); }
 .orbit-a { block-size: 84%; inline-size: 105%; transform: translate(-50%, -50%) rotate(-23deg); }
